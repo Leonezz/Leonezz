@@ -28,7 +28,7 @@ I build tools for reading, planning, and working with AI agents.
 ## AI Token Usage
 
 <p>
-  <a href="https://tokens.zhuwenq.cc/u/leonezz">
+  <a href="https://github.com/Leonezz/token-island">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://tokens.zhuwenq.cc/u/leonezz/card.svg?theme=dark&width=520">
       <source media="(prefers-color-scheme: light)" srcset="https://tokens.zhuwenq.cc/u/leonezz/card.svg?theme=light&width=520">
@@ -38,7 +38,7 @@ I build tools for reading, planning, and working with AI agents.
 </p>
 
 <p>
-  <a href="https://tokens.zhuwenq.cc/u/leonezz">
+  <a href="https://github.com/Leonezz/token-island">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://tokens.zhuwenq.cc/u/leonezz/chart.svg?type=heatmap&days=365&theme=dark">
       <source media="(prefers-color-scheme: light)" srcset="https://tokens.zhuwenq.cc/u/leonezz/chart.svg?type=heatmap&days=365&theme=light">
@@ -59,7 +59,7 @@ macOS · Cloudflare Workers
 
 [![Token Island stars](https://img.shields.io/github/stars/Leonezz/token-island?style=flat&label=stars&labelColor=30363d&color=8a6b3e)](https://github.com/Leonezz/token-island/stargazers)
 [![Token Island release](https://img.shields.io/github/v/release/Leonezz/token-island?style=flat&label=release&labelColor=30363d&color=4f7564&display_name=tag&sort=semver)](https://github.com/Leonezz/token-island/releases)
-[![Token Island tokens](https://tokens.zhuwenq.cc/u/leonezz/badge.svg?metric=tokens&label=tokens&theme=auto)](https://tokens.zhuwenq.cc/u/leonezz)
+[![Token Island tokens](https://tokens.zhuwenq.cc/u/leonezz/badge.svg?metric=tokens&label=tokens&theme=auto)](https://github.com/Leonezz/token-island)
 
 ### [Quire](https://github.com/Leonezz/quire)
 
